@@ -1,7 +1,7 @@
 import google.generativeai as genai
 import streamlit as st
 from PIL import Image
-genai.configure(api_key="AIzaSyC8XK2ngJhptPwZPKtdOy1xjuBt2nnwJ8M")
+genai.configure("API KEY")# replace with api key
 model=genai.GenerativeModel("gemini-2.5-flash")  
 st.title("Image Q/A with Gemini")
 a = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png", "AVIF"])
